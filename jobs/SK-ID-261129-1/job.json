@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #13 · DARATAN VS PASIFIK",
+ "latar": "panggung",
+ "hook": [
+  "SEMUA DARATAN",
+  "*MASUK PASIFIK*",
+  "MUAT ATAU TIDAK?"
+ ],
+ "opsi": [
+  "KURANG 16 JUTA KM²",
+  "PAS, TANPA SISA",
+  "MASIH SISA 16 JUTA KM²"
+ ],
+ "benar": 2,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 149000000.0,
+   "satuan": "KM² · SEMUA DARATAN",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "SAMUDRA PASIFIK = *165 JUTA KM²*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "165 − 149 = *16 juta km²*",
+   "hasil": "sisa 16 juta km²",
+   "sub": "± 8× LUAS INDONESIA"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "kotak",
+  "item": [
+   {
+    "label": "SAMUDRA PASIFIK",
+    "nilai": 165.0,
+    "teks": "165 juta km²",
+    "benda": "water wave",
+    "benda_umum": "globe",
+    "utama": true,
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "SEMUA DARATAN",
+    "nilai": 149.0,
+    "teks": "149 juta km²",
+    "benda": "globe",
+    "benda_umum": "world map",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "sisanya ± 8× luas Indonesia"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakanmu",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
