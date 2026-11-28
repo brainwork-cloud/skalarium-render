@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #5 · LAND VS PACIFIC",
+ "latar": "panggung",
+ "hook": [
+  "ALL LAND ON EARTH",
+  "*INSIDE THE PACIFIC*",
+  "DOES IT FIT?"
+ ],
+ "opsi": [
+  "16 MILLION KM² SHORT",
+  "AN EXACT FIT",
+  "16 MILLION KM² TO SPARE"
+ ],
+ "benar": 2,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 149000000.0,
+   "satuan": "KM² · ALL LAND",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "PACIFIC OCEAN = *165 MILLION KM²*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "165 − 149 = *16 million km²*",
+   "hasil": "16 million km² left",
+   "sub": "± 2× THE SIZE OF AUSTRALIA"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "kotak",
+  "item": [
+   {
+    "label": "PACIFIC OCEAN",
+    "nilai": 165.0,
+    "teks": "165 million km²",
+    "benda": "water wave",
+    "benda_umum": "globe",
+    "utama": true,
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "ALL LAND",
+    "nilai": 149.0,
+    "teks": "149 million km²",
+    "benda": "globe",
+    "benda_umum": "world map",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "answer",
+  "sub": "room left for two Australias"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Did",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
