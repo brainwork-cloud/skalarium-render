@@ -1,0 +1,81 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #14 · KECEPATAN CAHAYA",
+ "latar": "panggung",
+ "hook": [
+  "CAHAYA 1 DETIK",
+  "*KELILING BUMI*",
+  "BERAPA KALI?"
+ ],
+ "opsi": [
+  "1 KALI",
+  "7,5 KALI",
+  "75 KALI"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 299792.0,
+   "satuan": "KM PER DETIK",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "KELILING BUMI = *40.075 KM*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "299.792 ÷ 40.075 = *7,5 kali*",
+   "hasil": "7,5 kali",
+   "sub": "KELILING BUMI DALAM 1 DETIK"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "CAHAYA 1 DETIK",
+    "nilai": 299792.0,
+    "teks": "299.792 km",
+    "benda": "high voltage",
+    "benda_umum": "light bulb",
+    "utama": true,
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "KELILING BUMI",
+    "nilai": 40075.0,
+    "teks": "40.075 km",
+    "benda": "globe",
+    "benda_umum": "earth",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "BUMI KE BULAN",
+    "nilai": 384400.0,
+    "teks": "384.400 km",
+    "benda": "full moon",
+    "benda_umum": "moon",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "ke Bulan cuma ± 1,3 detik"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakanmu",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
