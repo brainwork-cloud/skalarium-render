@@ -1,0 +1,81 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #6 · SPEED OF LIGHT",
+ "latar": "panggung",
+ "hook": [
+  "LIGHT, 1 SECOND",
+  "*AROUND THE EARTH*",
+  "HOW MANY TIMES?"
+ ],
+ "opsi": [
+  "1 TIME",
+  "7.5 TIMES",
+  "75 TIMES"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 299792.0,
+   "satuan": "KM PER SECOND",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "AROUND THE EARTH = *40,075 KM*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "299,792 ÷ 40,075 = *7.5 times*",
+   "hasil": "7.5 times",
+   "sub": "AROUND THE EARTH IN 1 SECOND"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "LIGHT, 1 SEC",
+    "nilai": 299792.0,
+    "teks": "299,792 km",
+    "benda": "high voltage",
+    "benda_umum": "light bulb",
+    "utama": true,
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "AROUND THE EARTH",
+    "nilai": 40075.0,
+    "teks": "40,075 km",
+    "benda": "globe",
+    "benda_umum": "earth",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "EARTH TO MOON",
+    "nilai": 384400.0,
+    "teks": "384,400 km",
+    "benda": "full moon",
+    "benda_umum": "moon",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "answer",
+  "sub": "the Moon is only ± 1.3 seconds away"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Did",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}

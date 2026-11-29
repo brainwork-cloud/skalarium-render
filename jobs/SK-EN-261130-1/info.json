@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "In just one second, how many times can light travel around the Earth?",
+  "dur": 4.47,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, 1 time. B, 7.5 times. Or C, 75 times.",
+  "dur": 7.14,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "Light travels 299,792 kilometers every second.",
+  "dur": 6.09,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "The Earth is 40,075 kilometers around at the equator.",
+  "dur": 3.94,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "So 299,792 divided by 40,075 gives about 7.5 times.",
+  "dur": 8.12,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "Even the Moon, 384,400 kilometers away, is only 1.3 seconds away for light. The answer is B, 7.5 laps of the Earth in one second!",
+  "dur": 11.21,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "Did you guess right? Tell us in the comments, and follow Skalarium!",
+  "dur": 3.8,
+  "sr": 48000
+ }
+]
