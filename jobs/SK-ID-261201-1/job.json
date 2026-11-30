@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "ceria",
+ "seri": "TEBAK DULU #15 · MI INSTAN",
+ "latar": "panggung",
+ "hook": [
+  "MI INSTAN",
+  "*SE-INDONESIA*",
+  "BERAPA PER HARI?"
+ ],
+ "opsi": [
+  "4 JUTA",
+  "40 JUTA",
+  "400 JUTA"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 14500000000.0,
+   "satuan": "PORSI PER TAHUN · 2025",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "1 TAHUN = *365 HARI*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "14,5 miliar ÷ 365 = *± 40 juta*",
+   "hasil": "± 40 juta",
+   "sub": "PORSI MI INSTAN PER HARI"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "DUNIA",
+    "nilai": 124.0,
+    "teks": "124 miliar",
+    "benda": "globe",
+    "benda_umum": "earth",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "INDONESIA",
+    "nilai": 14.5,
+    "teks": "14,5 miliar",
+    "benda": "steaming bowl",
+    "benda_umum": "bowl",
+    "utama": true,
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "± 460 porsi setiap detik"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakanmu",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
