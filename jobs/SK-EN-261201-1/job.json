@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "ceria",
+ "seri": "GUESS FIRST #7 · INSTANT NOODLES",
+ "latar": "panggung",
+ "hook": [
+  "INSTANT NOODLES",
+  "*WORLDWIDE*",
+  "PER SECOND?"
+ ],
+ "opsi": [
+  "40 SERVINGS",
+  "400 SERVINGS",
+  "3,900 SERVINGS"
+ ],
+ "benar": 2,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 124000000000.0,
+   "satuan": "SERVINGS PER YEAR · 2025",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "1 YEAR = *31.5 MILLION SECONDS*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "124 billion ÷ 31.5 million = *± 3,900*",
+   "hasil": "± 3,900",
+   "sub": "SERVINGS EVERY SECOND"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "WORLD",
+    "nilai": 124.0,
+    "teks": "124 billion",
+    "benda": "globe",
+    "benda_umum": "earth",
+    "utama": true,
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "INDONESIA",
+    "nilai": 14.5,
+    "teks": "14.5 billion",
+    "benda": "steaming bowl",
+    "benda_umum": "bowl",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "answer",
+  "sub": "± 340 million servings a day"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Did",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}

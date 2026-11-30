@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "Every single second, how many servings of instant noodles does the world eat?",
+  "dur": 4.09,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, 40 servings. B, 400 servings. Or C, 3,900 servings.",
+  "dur": 6.94,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "According to the World Instant Noodles Association, the world ate 124 billion servings in 2025.",
+  "dur": 6.36,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "A year has about 31.5 million seconds.",
+  "dur": 2.85,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "So 124 billion divided by 31.5 million gives about 3,900 servings.",
+  "dur": 6.14,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "Indonesia alone ate 14.5 billion of them. The answer is C, about 3,900 servings every second!",
+  "dur": 8.13,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "Did you guess right? Tell us in the comments, and follow Skalarium!",
+  "dur": 3.42,
+  "sr": 48000
+ }
+]
