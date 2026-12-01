@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #16 · NEW HORIZONS",
+ "latar": "panggung",
+ "hook": [
+  "KE PLUTO",
+  "*BUTUH 9 TAHUN*",
+  "BAGAIMANA CAHAYA?"
+ ],
+ "opsi": [
+  "5,5 JAM",
+  "2 HARI",
+  "3 MINGGU"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 5910000000.0,
+   "satuan": "KM JARAK KE PLUTO",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "Roket butuh perjalanan *9 TAHUN*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "Jarak 5,91 miliar km ÷ cahaya = *5,5 jam*",
+   "hasil": "5,5 JAM",
+   "sub": "WAKTU TEMPUH CAHAYA"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "CAHAYA",
+    "nilai": 5.5,
+    "teks": "5,5 jam",
+    "utama": true,
+    "benda": "laser",
+    "benda_umum": "light",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "ROKET",
+    "nilai": 78840.0,
+    "teks": "9 tahun",
+    "benda": "spacecraft",
+    "benda_umum": "machine",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "Cahaya hanya butuh 5,5 jam!"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
