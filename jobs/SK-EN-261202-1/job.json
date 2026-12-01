@@ -1,0 +1,74 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #8 · ALL MINED GOLD",
+ "latar": "panggung",
+ "hook": [
+  "ALL MINED GOLD",
+  "*INTO ONE CUBE*",
+  "HOW TALL IS IT?"
+ ],
+ "opsi": [
+  "ABOUT 22 METERS",
+  "ABOUT 85 METERS",
+  "ABOUT 250 METERS"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 201296.0,
+   "satuan": "TONNES OF GOLD MINED",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "Density of gold is *19.3 g/cm³*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "Total volume melted = *Cube side 21.7 m*",
+   "hasil": "21.7 meters",
+   "sub": "TOTAL HEIGHT"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "GOLD CUBE",
+    "nilai": 21.7,
+    "teks": "21.7 m",
+    "utama": true,
+    "benda": "cube",
+    "benda_umum": "box",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "7-STORY BLDG",
+    "nilai": 22.0,
+    "teks": "22 m",
+    "utama": false,
+    "benda": "building",
+    "benda_umum": "tower",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "Exact side length is 21.7 meters"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
