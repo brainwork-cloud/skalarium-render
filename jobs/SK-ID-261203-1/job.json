@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #17 · MENARA PISA",
+ "latar": "panggung",
+ "hook": [
+  "MENARA PISA",
+  "*MIRING DAN KUNO*",
+  "BERAPA BERATNYA?"
+ ],
+ "opsi": [
+  "5.000 TON",
+  "14.500 TON",
+  "30.000 TON"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 14500.0,
+   "satuan": "BERAT TOTAL MENARA PISA",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "Setara dengan *RIBUAN GAJAH*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "14.500 ton ÷ 5 ton = *± 2.900 GAJAH*",
+   "hasil": "± 2.900 GAJAH",
+   "sub": "BEBAN MASIF YANG STABIL"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "MENARA PISA",
+    "nilai": 14500.0,
+    "teks": "14.500 ton",
+    "utama": true,
+    "benda": "tower",
+    "benda_umum": "building",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "PEMBANDING",
+    "nilai": 5000.0,
+    "teks": "5.000 ton",
+    "benda": "building",
+    "benda_umum": "building",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "14.500 ton"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
