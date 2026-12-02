@@ -1,0 +1,80 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #9 · GRAND CANYON",
+ "latar": "bumi",
+ "hook": [
+  "EIFFEL TOWER",
+  "*IN THE CANYON*",
+  "HOW DEEP IS IT?"
+ ],
+ "opsi": [
+  "2 EIFFEL TOWERS",
+  "5.6 EIFFEL TOWERS",
+  "10 EIFFEL TOWERS"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 1857.0,
+   "satuan": "METRES DEEP · CANYON DEPTH",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "1 Eiffel Tower = *330 METRES*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "1857 ÷ 330 = *5.62 Eiffel Towers*",
+   "hasil": "± 5.6 TOWERS",
+   "sub": "STACKED VERTICALLY"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "GRAND CANYON",
+    "nilai": 1857.0,
+    "teks": "1857 m",
+    "utama": true,
+    "benda": "canyon",
+    "benda_umum": "nature",
+    "ikon": null
+   },
+   {
+    "label": "EIFFEL TOWER",
+    "nilai": 330.0,
+    "teks": "330 m",
+    "utama": false,
+    "benda": "tower",
+    "benda_umum": "building",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The",
+  "sub": "≈ 5.6 Eiffel Towers deep"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The",
+  "kata_follow": "follow"
+ },
+ "bumi": {
+  "lat": 36.1069,
+  "lon": -112.1129,
+  "sorot": "",
+  "label": "Grand Canyon"
+ },
+ "subjek": "subjek.png"
+}
