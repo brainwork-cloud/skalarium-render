@@ -1,0 +1,80 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #10 · PACIFIC OCEAN",
+ "latar": "bumi",
+ "hook": [
+  "PACIFIC OCEAN",
+  "*GIANT POOL*",
+  "HOW MANY POOLS?"
+ ],
+ "opsi": [
+  "1.3 BILLION POOLS",
+  "13 BILLION POOLS",
+  "132 BILLION POOLS"
+ ],
+ "benar": 2,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 165250000.0,
+   "satuan": "SQUARE KILOMETERS",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "1 pool = *0.00125 square kilometers*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "165M km² ÷ 0.00125 = *132 billion pools*",
+   "hasil": "± 132 billion",
+   "sub": "OLYMPIC POOLS"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "kotak",
+  "item": [
+   {
+    "label": "PACIFIC OCEAN",
+    "nilai": 165250000.0,
+    "teks": "165M km²",
+    "utama": true,
+    "benda": "ocean",
+    "benda_umum": "water",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "OLYMPIC POOL",
+    "nilai": 1250000.0,
+    "teks": "0.00125 km²",
+    "utama": false,
+    "benda": "pool",
+    "benda_umum": "building",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The",
+  "sub": "≈ 132 billion Olympic pools"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The",
+  "kata_follow": "follow"
+ },
+ "bumi": {
+  "lat": 0.0,
+  "lon": -160.0,
+  "sorot": "",
+  "label": "Pacific Ocean"
+ },
+ "subjek": "subjek.png"
+}
