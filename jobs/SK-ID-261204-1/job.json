@@ -1,0 +1,67 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #18 · DNA STORAGE",
+ "latar": "panggung",
+ "hook": [
+  "DNA STORAGE",
+  "*BERAPAKAH*",
+  "GRAM DNA?"
+ ],
+ "opsi": [
+  "0,17 MG DNA",
+  "2 MG DNA",
+  "200 MG DNA"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "fakta",
+   "teks": "DNA Fountain dapat menyimpan 215 petabytes per gram DNA."
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "Hard drive desktop terbaru berkapasitas 36 TB."
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "36 TB ÷ 215.000 TB/g = *0,000167 g* → *0,17 mg*",
+   "hasil": "0,17 mg",
+   "sub": "DNA"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "bola",
+  "item": [
+   {
+    "label": "DNA",
+    "nilai": 0.17,
+    "teks": "0,17 mg",
+    "utama": true,
+    "ikon": null
+   },
+   {
+    "label": "1 GRAM",
+    "nilai": 1000.0,
+    "teks": "1 g",
+    "ikon": null
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b7",
+  "kata": "Jawabannya",
+  "sub": "≈ 0,17 mg DNA"
+ },
+ "penutup": {
+  "baris": "b8",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
