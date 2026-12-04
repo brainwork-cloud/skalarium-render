@@ -1,0 +1,74 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #19 · DEBIT AIR SUNGAI",
+ "latar": "panggung",
+ "hook": [
+  "DEBIT AIR AMAZON",
+  "*BERAPA KALI LIPAT*",
+  "DIBANDING NIL?"
+ ],
+ "opsi": [
+  "SEKITAR 10 KALI LIPAT",
+  "SEKITAR 100 KALI LIPAT",
+  "SEKITAR 30 KALI LIPAT"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 87.0,
+   "satuan": "KM³ PER TAHUN · SUNGAI NIL",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "Debit Nil hanya sekitar *1%* dari debit Amazon"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "100% ÷ 1% = *100 KALI LIPAT*",
+   "hasil": "100 KALI",
+   "sub": "PERBANDINGAN ALIRAN AIR"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "SUNGAI AMAZON",
+    "nilai": 100.0,
+    "teks": "100%",
+    "utama": true,
+    "benda": "river",
+    "benda_umum": "water",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "SUNGAI NIL",
+    "nilai": 1.0,
+    "teks": "1%",
+    "utama": false,
+    "benda": "river",
+    "benda_umum": "water",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "Amazon 100 kali lebih besar"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
