@@ -1,0 +1,83 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #20 · BAKTERI TUBUH",
+ "latar": "panggung",
+ "hook": [
+  "BAKTERI E. COLI",
+  "*DITUMPUK KE ATAS*",
+  "SETINGGI APA?"
+ ],
+ "opsi": [
+  "SETINGGI MONAS",
+  "SETINGGI 76 KM",
+  "MELINGKARI BUMI"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 38000000000000.0,
+   "satuan": "TOTAL BAKTERI DI TUBUH",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "rumus",
+   "teks": "0,1% × 38 triliun = *38 MILIAR SEL*",
+   "hasil": "38 MILIAR",
+   "sub": "JUMLAH E. COLI DI USUS"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "38 miliar × 2,0 μm = *76.000 METER*",
+   "hasil": "76 KM",
+   "sub": "PANJANG SELURUH TUMPUKAN"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "TUMPUKAN E. COLI",
+    "nilai": 76.0,
+    "teks": "76 km",
+    "utama": true,
+    "benda": "bacteria",
+    "benda_umum": "microbe",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "GUNUNG EVEREST",
+    "nilai": 8.85,
+    "teks": "8,8 km",
+    "benda": "mountain",
+    "benda_umum": "nature",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "MONAS",
+    "nilai": 0.13,
+    "teks": "132 m",
+    "benda": "monas",
+    "benda_umum": "tower",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "Mencapai lapisan mesosfer (76 km)"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
