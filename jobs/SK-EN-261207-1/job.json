@@ -1,0 +1,75 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #11 · QR CODES",
+ "latar": "panggung",
+ "hook": [
+  "QR CODE",
+  "*HOW MANY BYTES*",
+  "IN LEVEL L?"
+ ],
+ "opsi": [
+  "26 BYTES",
+  "19 BYTES",
+  "7 BYTES"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 26.0,
+   "satuan": "code bytes",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "rumus",
+   "teks": "19 data bytes + 7 ECC bytes = *26 bytes*",
+   "hasil": "26 code bytes",
+   "sub": "LEVEL L"
+  },
+  {
+   "baris": "b5",
+   "jenis": "fakta",
+   "teks": "QR codes are processed using Reed‑Solomon error correction."
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "TOTAL",
+    "nilai": 26.0,
+    "teks": "26 bytes",
+    "utama": true,
+    "ikon": null
+   },
+   {
+    "label": "DATA",
+    "nilai": 19.0,
+    "teks": "19 bytes",
+    "ikon": null
+   },
+   {
+    "label": "ECC",
+    "nilai": 7.0,
+    "teks": "7 bytes",
+    "ikon": null
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The",
+  "sub": "26 code bytes total"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}

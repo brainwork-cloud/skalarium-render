@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "How many code bytes does a Level L QR symbol contain?",
+  "dur": 3.24,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, 26 bytes. B, 19 bytes. Or C, 7 bytes.",
+  "dur": 6.36,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "A Version 1 QR symbol with level L has a total of 26 code bytes.",
+  "dur": 4.66,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "Those bytes are split into 19 data bytes and 7 error‑correction bytes.",
+  "dur": 4.26,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "QR codes use Reed‑Solomon error correction to recover the data.",
+  "dur": 3.57,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "The answer is A, 26 bytes total.",
+  "dur": 2.97,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "The next one is even crazier. Don't forget to follow Skalarium!",
+  "dur": 3.93,
+  "sr": 48000
+ }
+]
