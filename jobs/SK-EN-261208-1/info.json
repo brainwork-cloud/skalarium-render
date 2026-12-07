@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "A tiny popcorn kernel turns into a huge puff, how many times does it expand?",
+  "dur": 5.82,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, 25 times. B, 35 times. Or C, 55 times.",
+  "dur": 7.32,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "Each kernel's hull holds about 14 to 20 percent moisture, we'll use the midpoint of 17 percent.",
+  "dur": 6.03,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "That moisture vaporizes into steam when heated, creating a rapid pressure rise.",
+  "dur": 4.61,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "The range is 20 to 50 times, so the average is *35 times*.",
+  "dur": 4.4,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "The answer: a raw kernel is 1 unit, a popped one is about 35 units, a sphere 35 times larger.",
+  "dur": 7.6,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "The next one is even crazier. Don't forget to follow Skalarium!",
+  "dur": 4.27,
+  "sr": 48000
+ }
+]

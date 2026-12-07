@@ -1,0 +1,73 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "ceria",
+ "seri": "GUESS FIRST #12 · POPCORN",
+ "latar": "panggung",
+ "hook": [
+  "TINY KERNEL",
+  "*TURNS INTO*",
+  "HUGE PUFF?"
+ ],
+ "opsi": [
+  "25 TIMES",
+  "35 TIMES",
+  "55 TIMES"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 17.0,
+   "satuan": "percent moisture in hull",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "Water turns to *STEAM*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "The range is 20 to 50 times, so the average is *35 times*",
+   "hasil": "35 TIMES",
+   "sub": "FROM RANGE"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "bola",
+  "item": [
+   {
+    "label": "RAW KERNEL",
+    "nilai": 1.0,
+    "teks": "1×",
+    "benda": "kernel",
+    "benda_umum": "seed",
+    "ikon": null
+   },
+   {
+    "label": "POPPED",
+    "nilai": 35.0,
+    "teks": "35×",
+    "utama": true,
+    "benda": "popcorn",
+    "benda_umum": "snack",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The",
+  "sub": "expands about 35×"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
