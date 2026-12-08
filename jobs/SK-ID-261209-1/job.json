@@ -1,0 +1,79 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "ceria",
+ "seri": "TEBAK DULU #21 · MAGNET TERKUAT",
+ "latar": "panggung",
+ "hook": [
+  "MAGNET NEODYMIUM",
+  "*HILANG KEKUATAN*",
+  "DI SUHU BERAPA?"
+ ],
+ "opsi": [
+  "100 °C",
+  "320 °C",
+  "850 °C"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "fakta",
+   "teks": "Dikembangkan pertama kali pada *TAHUN 1984*"
+  },
+  {
+   "baris": "b4",
+   "jenis": "hitung",
+   "nilai": 1.3,
+   "satuan": "TESLA · REMANENSI MAGNETIK",
+   "desimal": 1
+  },
+  {
+   "baris": "b5",
+   "jenis": "fakta",
+   "teks": "Suhu Curie membuat sifat magnetik *LENYAP TOTAL*"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "AIR MENDIDIH",
+    "nilai": 100.0,
+    "teks": "100 °C",
+    "benda": "water",
+    "benda_umum": "liquid",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "SUHU CURIE",
+    "nilai": 320.0,
+    "teks": "320 °C",
+    "utama": true,
+    "benda": "magnet",
+    "benda_umum": "tool",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "PELEBURAN EMAS",
+    "nilai": 1064.0,
+    "teks": "1.064 °C",
+    "benda": "gold",
+    "benda_umum": "mineral",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "Suhu Curie NdFeB = 320 °C"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
