@@ -1,0 +1,81 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "ceria",
+ "seri": "GUESS FIRST #13 · CRUISE VS RIVER",
+ "latar": "bumi",
+ "hook": [
+  "GIANT CRUISE SHIPS",
+  "*LINED UP ON NILE*",
+  "HOW MANY FIT?"
+ ],
+ "opsi": [
+  "AROUND 1,950 SHIPS",
+  "AROUND 19,580 SHIPS",
+  "AROUND 195,800 SHIPS"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 7088.0,
+   "satuan": "KILOMETERS · NILE LENGTH",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "hitung",
+   "nilai": 362.0,
+   "satuan": "METERS · SHIP LENGTH",
+   "desimal": 0
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "7,088,000 m ÷ 362 m = *19,580 ships*",
+   "hasil": "19,580 ships",
+   "sub": "END-TO-END ALONG THE NILE"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "CRUISE SHIPS",
+    "nilai": 19580.0,
+    "teks": "19,580 ships",
+    "utama": true,
+    "benda": "cruise ship",
+    "benda_umum": "ship",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "SHIP CREW",
+    "nilai": 2300.0,
+    "teks": "2,300 crew",
+    "benda": "person",
+    "benda_umum": "people",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "Exact count: 19,580 ships end-to-end"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "bumi": {
+  "lat": 26.8206,
+  "lon": 30.8025,
+  "sorot": "818",
+  "label": "Nile River"
+ },
+ "subjek": "subjek.png"
+}
