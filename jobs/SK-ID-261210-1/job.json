@@ -1,0 +1,85 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "ceria",
+ "seri": "TEBAK DULU #22 · UKURAN LAUT",
+ "latar": "panggung",
+ "hook": [
+  "SATU PAUS BIRU",
+  "*SEPANJANG APA*",
+  "DIBANDING LUMBA?"
+ ],
+ "opsi": [
+  "SEKITAR 5 EKOR",
+  "SEKITAR 20 EKOR",
+  "SEKITAR 50 EKOR"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 33.0,
+   "satuan": "METER · REKOR PAUS BIRU",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "hitung",
+   "nilai": 1.7,
+   "satuan": "METER · LUMBA-LUMBA MAUI",
+   "desimal": 1
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "33 ÷ 1,7 = *19,4 EKOR*",
+   "hasil": "≈ 20 EKOR",
+   "sub": "DERETAN LUMBA-LUMBA"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "PAUS BIRU",
+    "nilai": 33.0,
+    "teks": "33 m",
+    "utama": true,
+    "benda": "whale",
+    "benda_umum": "fish",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "ORCA",
+    "nilai": 9.5,
+    "teks": "9,5 m",
+    "utama": false,
+    "benda": "dolphin",
+    "benda_umum": "fish",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "LUMBA MAUI",
+    "nilai": 1.7,
+    "teks": "1,7 m",
+    "utama": false,
+    "benda": "dolphin",
+    "benda_umum": "fish",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "≈ 19,4 atau dibulatkan 20 ekor"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
