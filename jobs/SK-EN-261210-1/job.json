@@ -1,0 +1,81 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #14 · ANCIENT ZERO",
+ "latar": "panggung",
+ "hook": [
+  "EARLIEST ZERO",
+  "*PLACEHOLDER*",
+  "FROM WHICH YEAR?"
+ ],
+ "opsi": [
+  "700 BC",
+  "300 BC",
+  "AD 150"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 150.0,
+   "satuan": "YEAR AD · PTOLEMY ALMAGEST",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "hitung",
+   "nilai": 300.0,
+   "satuan": "YEAR BC · TWO SLANTED WEDGES",
+   "desimal": 0
+  },
+  {
+   "baris": "b5",
+   "jenis": "fakta",
+   "teks": "Kish tablet used *THREE HOOKS* as a placeholder"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "PTOLEMY",
+    "nilai": 1876.0,
+    "teks": "1,876 YEARS AGO",
+    "benda": "scroll",
+    "benda_umum": "paper",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "WEDGES",
+    "nilai": 2326.0,
+    "teks": "2,326 YEARS AGO",
+    "benda": "wedge",
+    "benda_umum": "stone",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "KISH TABLET",
+    "nilai": 2726.0,
+    "teks": "2,726 YEARS AGO",
+    "utama": true,
+    "benda": "tablet",
+    "benda_umum": "stone",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "700 BC Kish tablet (3 hooks symbol)"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
