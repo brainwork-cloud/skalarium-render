@@ -1,0 +1,74 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #15 · HUMAN DNA",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "STRETCH ALL YOUR",
+  "*CELLULAR DNA*",
+  "HOW FAR REACH?"
+ ],
+ "opsi": [
+  "ACROSS THE PACIFIC",
+  "TO THE MOON AND BACK",
+  "EARTH TO THE SUN AND BACK"
+ ],
+ "benar": 2,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 2.05,
+   "satuan": "METERS OF DNA PER CELL",
+   "desimal": 2
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "Body contains *30 TRILLION CELLS*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "30 trillion × 2.05 m = *61.5 billion km*",
+   "hasil": "61.5B km",
+   "sub": "TOTAL DNA LENGTH"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "TOTAL DNA",
+    "nilai": 61500.0,
+    "teks": "61.5B km",
+    "utama": true,
+    "benda": "dna",
+    "benda_umum": "molecule",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "SUN ROUND TRIP",
+    "nilai": 300.0,
+    "teks": "0.3B km",
+    "benda": "sun",
+    "benda_umum": "star",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "Over 200 round trips to the Sun!"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
