@@ -1,0 +1,82 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #23 · EMAS DUNIA",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "SEMUA EMAS DUNIA",
+  "*DITUMPUK JADI KUBUS*",
+  "SEBERAPA TINGGI?"
+ ],
+ "opsi": [
+  "SETINGGI MONAS (132 M)",
+  "SETINGGI GEDUNG 7 LANTAI",
+  "SETINGGI GUNUNG EVEREST"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 201296.0,
+   "satuan": "TON EMAS DI ATAS TANAH",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "Semua emas dunia dilebur jadi *SATU KUBUS* padat"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "Tiap sisi kubus emas = *21,7 METER*",
+   "hasil": "21,7 METER",
+   "sub": "TINGGI KUBUS EMAS"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "KUBUS EMAS",
+    "nilai": 21.7,
+    "teks": "21,7 m",
+    "utama": true,
+    "benda": "gold",
+    "benda_umum": "metal",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "GEDUNG 7 LANTAI",
+    "nilai": 24.0,
+    "teks": "± 24 m",
+    "benda": "building",
+    "benda_umum": "building",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "MONAS",
+    "nilai": 132.0,
+    "teks": "132 m",
+    "benda": "monument",
+    "benda_umum": "tower",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "Tinggi kubus hanya 21,7 meter"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
