@@ -3,6 +3,7 @@
 // Tujuan: render ±5-10x lebih cepat dari versi 3D, benda yang dibahas (subjek.png / ikon_N.png) tetap tampil di tiap adegan.
 // Alur dan waktu identik dengan versi 3D: hook -> opsi + hitung mundur -> langkah -> perbandingan -> jawaban -> penutup.
 import { W, H, E, clamp, lerp, seg, win, seeded, el, show, pop, makeSubs, timeline, boot } from '/lib/engine.js';
+import { pasangTokoh } from './tokoh.js';
 
 const bell = (t, c, w) => Math.exp(-(((t - c) / w) ** 2));
 const CHECK = '<svg width="54" height="54" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#5be39a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -352,6 +353,9 @@ boot(async (info, D) => {
   }
 
   // ================================================================ render per frame
+  // Tokoh tetap "Kala" (10 Des 2026): hanya bila job.json berisi "tokoh"; tanpa itu video tidak berubah.
+  const tokoh = D.tokoh ? pasangTokoh({ ov: document.getElementById('ov'), job: D, lang, benar, optT, tCount, tDive, tAns, tOut, END }) : null;
+
   function render(t) {
     const set = setAt(t);
     show(A, set === 'A' ? 1 : 0); show(Dset, set === 'D' ? 1 : 0); show(Cset, set === 'C' ? 1 : 0);
@@ -506,6 +510,7 @@ boot(async (info, D) => {
     show(topfade, Math.max(1 - seg(t, LO.t0 - 0.1, LO.t0 + 0.2), win(t, tDive + 0.05, tOut, 0.2), seg(t, tNext - 0.2, tNext)) * 0.85);
     subs.update(t);
     if (t > tCount - 0.15 && t < tDive) show(subs.box, 0);
+    if (tokoh) tokoh(t);
   }
 
   const raw = [0, LO.t0 + 1.5, tDive, ...steps.map(s => s.t - 0.12), tCmp, tAns - 0.2, tOut, END].filter(x => x !== null && x >= 0 && x <= END).sort((a, b) => a - b);
