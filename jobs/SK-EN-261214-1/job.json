@@ -1,0 +1,84 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "ceria",
+ "seri": "GUESS FIRST #16 · TOILET FLUSH",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "HOW MUCH WATER",
+  "*DID OLD TOILETS*",
+  "USE PER FLUSH?"
+ ],
+ "opsi": [
+  "6.1 LITERS",
+  "13 LITERS",
+  "24 LITERS"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 6.1,
+   "satuan": "LITERS · MODERN STANDARD",
+   "desimal": 1
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "High-efficiency toilets need only *4.9 liters* or less"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "3.4 US gallons = *13 liters*",
+   "hasil": "13 L",
+   "sub": "PRE-1994 US RESIDENTIAL TOILETS"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "HIGH-EFFICIENCY",
+    "nilai": 4.9,
+    "teks": "4.9 L",
+    "utama": false,
+    "benda": "toilet",
+    "benda_umum": "appliance",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "MODERN TOILET",
+    "nilai": 6.1,
+    "teks": "6.1 L",
+    "utama": false,
+    "benda": "toilet",
+    "benda_umum": "appliance",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "PRE-1994 TOILET",
+    "nilai": 13.0,
+    "teks": "13 L",
+    "utama": true,
+    "benda": "toilet",
+    "benda_umum": "appliance",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "13 L per flush (pre-1994)"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
