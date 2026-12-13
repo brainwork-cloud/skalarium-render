@@ -1,0 +1,82 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #24 · DETAK JANTUNG",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "SEUMUR HIDUP,",
+  "*JANTUNG BERDETAK*",
+  "BERAPA KALI?"
+ ],
+ "opsi": [
+  "SEKITAR 2,8 MILIAR KALI",
+  "SEKITAR 500 JUTA KALI",
+  "SEKITAR 12 MILIAR KALI"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 73.3,
+   "satuan": "TAHUN · HARAPAN HIDUP DUNIA",
+   "desimal": 1
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "Rata-rata detak istirahat = *73 bpm*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "73,3 thn × 38,37 jt detak/thn = *2,81 MILIAR*",
+   "hasil": "± 2,8 Miliar",
+   "sub": "TOTAL DETAK SEUMUR HIDUP"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "TOTAL DETAK",
+    "nilai": 2813.0,
+    "teks": "2,8 Miliar",
+    "utama": true,
+    "benda": "heart",
+    "benda_umum": "organ",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "OPSI B",
+    "nilai": 500.0,
+    "teks": "500 Juta",
+    "benda": "clock",
+    "benda_umum": "tool",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "OPSI C",
+    "nilai": 12000.0,
+    "teks": "12 Miliar",
+    "benda": "star",
+    "benda_umum": "symbol",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "± 2,8 miliar detakan dalam 73,3 tahun"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
