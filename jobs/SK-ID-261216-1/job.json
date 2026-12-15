@@ -1,0 +1,82 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "ceria",
+ "seri": "TEBAK DULU #25 · REKOR SEPEDA",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "REKOR TERCEPAT",
+  "*SEPEDA KAYUH*",
+  "BERAPA KM/JAM?"
+ ],
+ "opsi": [
+  "120 KM/JAM",
+  "244 KM/JAM",
+  "340 KM/JAM"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 26.508,
+   "satuan": "KM/JAM · REKOR TAHUN 1876",
+   "desimal": 3
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "Tahun 1973, Allan Abbott tembus *223 KM/JAM* di Bonneville Salt Flats"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "Tahun 1985 John Howard melaju *LEBIH CEPAT*",
+   "hasil": "244 km/jam",
+   "sub": "REKOR MOTOR-PACED"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "REKOR 1876",
+    "nilai": 26.5,
+    "teks": "26,5 km/jam",
+    "benda": "bicycle",
+    "benda_umum": "vehicle",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "ABBOTT 1973",
+    "nilai": 223.0,
+    "teks": "223 km/jam",
+    "benda": "bicycle",
+    "benda_umum": "vehicle",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "HOWARD 1985",
+    "nilai": 244.0,
+    "teks": "244 km/jam",
+    "utama": true,
+    "benda": "bicycle",
+    "benda_umum": "vehicle",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "244 km/jam oleh John Howard (1985)"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
