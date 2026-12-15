@@ -1,0 +1,67 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #17 · DIAMOND VALUE",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "HOW MUCH CAN",
+  "*ONE GRAM*",
+  "OF DIAMOND COST?"
+ ],
+ "opsi": [
+  "$1.2 MILLION",
+  "$10.8 MILLION",
+  "$45.5 MILLION"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "fakta",
+   "teks": "5 carats of diamond weighs exactly *1.0 GRAM*"
+  },
+  {
+   "baris": "b4",
+   "jenis": "hitung",
+   "nilai": 5.0,
+   "satuan": "CARATS VIVID PINK DIAMOND",
+   "desimal": 0
+  }
+ ],
+ "banding": {
+  "baris": "b5",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "1G PINK GEM",
+    "nilai": 10.8,
+    "teks": "$10.8M",
+    "utama": true,
+    "benda": "diamond",
+    "benda_umum": "mineral",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "1.4G BLUE GEM",
+    "nilai": 10.5,
+    "teks": "10.5M CHF",
+    "benda": "diamond",
+    "benda_umum": "mineral",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b5",
+  "kata": "The answer",
+  "sub": "US$10.8M for a 5-carat (1.0g) pink diamond"
+ },
+ "penutup": {
+  "baris": "b6",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "key": "b1",
+  "teks": "What is the highest auction price ever paid for just one gram of diamond?",
+  "dur": 4.59,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, $1.2 million. B, $10.8 million. Or C, $45.5 million.",
+  "dur": 8.29,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "In the gem world, one gram equals exactly five carats.",
+  "dur": 3.83,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "A vivid pink gem weighing exactly 5 carats once crossed the auction block.",
+  "dur": 4.43,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "The answer is B, sold for an astonishing 10.8 million dollars for a single gram.",
+  "dur": 5.35,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "The next one is even crazier. Don't forget to follow Skalarium!",
+  "dur": 3.15,
+  "sr": 48000
+ }
+]
