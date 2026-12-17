@@ -1,0 +1,74 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "ceria",
+ "seri": "TEBAK DULU #26 · PRODUKSI PISANG",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "PANEN PISANG DUNIA",
+  "*SEBERAT APA*",
+  "DALAM SETAHUN?"
+ ],
+ "opsi": [
+  "148 JUTA TON",
+  "45 JUTA TON",
+  "320 JUTA TON"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "fakta",
+   "teks": "Data global mencatat *148 juta ton* pisang dan plantain"
+  },
+  {
+   "baris": "b4",
+   "jenis": "hitung",
+   "nilai": 26.0,
+   "satuan": "% DARI INDIA & CHINA",
+   "desimal": 0
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "Hanya *15%* masuk perdagangan dunia",
+   "hasil": "≈ 22 juta ton",
+   "sub": "VOLUME EKSPOR GLOBAL"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "TOTAL PRODUKSI",
+    "nilai": 148.0,
+    "teks": "148 juta ton",
+    "utama": true,
+    "benda": "banana",
+    "benda_umum": "fruit",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "EKSPOR DUNIA",
+    "nilai": 22.2,
+    "teks": "22 juta ton",
+    "benda": "ship",
+    "benda_umum": "boat",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "148 juta ton per tahun"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
