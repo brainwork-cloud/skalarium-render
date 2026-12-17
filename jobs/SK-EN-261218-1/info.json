@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "How many Earths could actually fit inside the Sun?",
+  "dur": 2.92,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, 1.3 million Earths. B, 330,000 Earths. Or C, 10,900 Earths.",
+  "dur": 8.56,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "The diameter of the Sun is about 109 times Earth's.",
+  "dur": 3.45,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "Because volume scales by the cube of diameter, we calculate 109 cubed, which equals nearly 1.3 million.",
+  "dur": 7.88,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "Even though the Sun's mass is only about 330,000 Earth masses, its giant volume can swallow far more.",
+  "dur": 6.84,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "The answer is A, about 1.3 million Earths.",
+  "dur": 3.52,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "The next one is even crazier. Don't forget to follow Skalarium!",
+  "dur": 3.57,
+  "sr": 48000
+ }
+]

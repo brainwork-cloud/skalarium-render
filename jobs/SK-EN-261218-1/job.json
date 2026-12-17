@@ -1,0 +1,77 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #18 · SUN VS EARTH",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "HOW MANY",
+  "*EARTHS FIT*",
+  "IN THE SUN?"
+ ],
+ "opsi": [
+  "1,300,000 EARTHS",
+  "330,000 EARTHS",
+  "10,900 EARTHS"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 109.0,
+   "satuan": "SUN DIAMETER VS EARTH",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "rumus",
+   "teks": "109 × 109 × 109 = *1,295,029*",
+   "hasil": "≈ 1.3 MILLION",
+   "sub": "EARTH VOLUMES IN SUN"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "SUN CAPACITY",
+    "nilai": 1300000.0,
+    "teks": "1.3M Earths",
+    "utama": true,
+    "benda": "Sun",
+    "benda_umum": "star",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "SUN MASS RATIO",
+    "nilai": 330000.0,
+    "teks": "330,000 Earths",
+    "benda": "Sun",
+    "benda_umum": "star",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "SMALLER GUESS",
+    "nilai": 10900.0,
+    "teks": "10,900 Earths",
+    "benda": "Earth",
+    "benda_umum": "planet",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "1.3 million Earths (109³)"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
