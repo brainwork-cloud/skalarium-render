@@ -1,0 +1,80 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #27 · SUPERVOLCANO",
+ "tokoh": true,
+ "latar": "bumi",
+ "hook": [
+  "KALDERA RAKSASA",
+  "*SUPERVOLCANO*",
+  "SELUAS APA?"
+ ],
+ "opsi": [
+  "SEKITAR 3.000 KM²",
+  "SEKITAR 17.000 KM²",
+  "SEKITAR 45.000 KM²"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 55.0,
+   "satuan": "KM · UKURAN UTAMA KALDERA",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "rumus",
+   "teks": "Panjang 100 km × lebar 30 km = *3.000 km²*",
+   "hasil": "± 3.000 km²",
+   "sub": "ESTIMASI KALDERA TOBA"
+  },
+  {
+   "baris": "b5",
+   "jenis": "fakta",
+   "teks": "Volume erupsi supervolcano tembus *>1.000 km³*"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "kotak",
+  "item": [
+   {
+    "label": "YELLOWSTONE",
+    "nilai": 17000.0,
+    "teks": "17.000 km²",
+    "utama": true,
+    "benda": "volcano",
+    "benda_umum": "mountain",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "DANAU TOBA",
+    "nilai": 3000.0,
+    "teks": "± 3.000 km²",
+    "benda": "lake",
+    "benda_umum": "water",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "Mencakup sekitar 17.000 km²"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "bumi": {
+  "lat": 44.428,
+  "lon": -110.588,
+  "sorot": "840",
+  "label": "Yellowstone"
+ },
+ "subjek": "subjek.png"
+}
