@@ -1,0 +1,74 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "ceria",
+ "seri": "GUESS FIRST #19 · LIGHT BULBS",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "HOW MANY BULBS",
+  "*TO OUTLAST ONE*",
+  "MODERN LED?"
+ ],
+ "opsi": [
+  "ABOUT 10 BULBS",
+  "ABOUT 50 BULBS",
+  "ABOUT 120 BULBS"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 5.0,
+   "satuan": "% ENERGY TO LIGHT",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "LEDs reach *100 lm/W*, far above old bulbs at 16 lm/W"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "LED lifespan = *50× incandescent lifespan*",
+   "hasil": "50 BULBS",
+   "sub": "TOTAL BULB REPLACEMENTS"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "ONE LED",
+    "nilai": 50.0,
+    "teks": "50× lifespan",
+    "utama": true,
+    "benda": "lightbulb",
+    "benda_umum": "lamp",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "OLD BULB",
+    "nilai": 1.0,
+    "teks": "1× lifespan",
+    "benda": "lightbulb",
+    "benda_umum": "lamp",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "≈ 50 incandescent bulbs"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The next",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}

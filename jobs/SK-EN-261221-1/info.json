@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "How many classic incandescent bulbs would you burn through before a single LED gives out?",
+  "dur": 5.14,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, about 10 bulbs. B, about 50 bulbs. Or C, about 120 bulbs.",
+  "dur": 8.25,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "Old incandescent bulbs waste most of their power, turning less than 5 percent into visible light.",
+  "dur": 5.94,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "A typical LED delivers 100 lumens per watt, crushing the old 16 lumens per watt.",
+  "dur": 5.65,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "Because they run so cool and efficient, their expected lifespan is vastly longer.",
+  "dur": 4.3,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "The answer is B, about 50 bulbs, lasting fifty times longer than an incandescent lamp.",
+  "dur": 5.92,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "The next one is even crazier. Don't forget to follow Skalarium!",
+  "dur": 3.19,
+  "sr": 48000
+ }
+]
