@@ -1,0 +1,76 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #20 · ARCTIC TERN",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "THE ARCTIC TERN",
+  "*TRAVELS FURTHEST*",
+  "OF ANY BIRD?"
+ ],
+ "opsi": [
+  "96,000 KM",
+  "48,700 KM",
+  "70,900 KM"
+ ],
+ "benar": 2,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 70900.0,
+   "satuan": "KM ROUND‑TRIP PER YEAR",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "A tagged tern from the Farne Islands logged 96,000 km in ten months"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "70,900 km ÷ 1 year = *70,900 km/year*",
+   "hasil": "≈ 71,000 km",
+   "sub": "AVERAGE ANNUAL MIGRATION"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "ARCTIC TERN",
+    "nilai": 70900.0,
+    "teks": "70,900 km",
+    "utama": true,
+    "ikon": null
+   },
+   {
+    "label": "RECORD TERN",
+    "nilai": 96000.0,
+    "teks": "96,000 km",
+    "ikon": null
+   },
+   {
+    "label": "NETHERLANDS",
+    "nilai": 48700.0,
+    "teks": "48,700 km",
+    "ikon": null
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "The answer",
+  "sub": "C, about 70,900 km per year"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "The",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
