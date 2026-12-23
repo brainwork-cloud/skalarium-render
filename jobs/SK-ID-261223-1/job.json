@@ -1,0 +1,78 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #28 · LISTRIK AC",
+ "tokoh": true,
+ "latar": "bumi",
+ "hook": [
+  "SEMUA AC DUNIA",
+  "*SEDOT LISTRIK*",
+  "SEBANYAK APA?"
+ ],
+ "opsi": [
+  "7 PERSEN LISTRIK DUNIA",
+  "22 PERSEN LISTRIK DUNIA",
+  "45 PERSEN LISTRIK DUNIA"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 1600000000.0,
+   "satuan": "UNIT AC DI BUMI",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "Pendingin udara menyedot energi raksasa setiap hari"
+  },
+  {
+   "baris": "b5",
+   "jenis": "fakta",
+   "teks": "Sebagian besar AC memiliki efisiensi COP antara 3,5 hingga 5"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "LISTRIK AC",
+    "nilai": 7.0,
+    "teks": "7%",
+    "utama": true,
+    "benda": "battery",
+    "benda_umum": "battery",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "LAINNYA",
+    "nilai": 93.0,
+    "teks": "93%",
+    "benda": "house",
+    "benda_umum": "building",
+    "ikon": "ikon_1.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "7% dari total listrik dunia (2022)"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "bumi": {
+  "lat": 20.0,
+  "lon": 0.0,
+  "sorot": "",
+  "label": "Bumi"
+ },
+ "subjek": "subjek.png"
+}
