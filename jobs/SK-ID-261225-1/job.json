@@ -1,0 +1,82 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "id",
+ "mood": "misteri",
+ "seri": "TEBAK DULU #29 · BATERAI RAKSASA",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "BERAPA KAPASITAS",
+  "*BATERAI RAKSASA*",
+  "DI ALASKA?"
+ ],
+ "opsi": [
+  "40 MEGAWATT",
+  "129 MEGAWATT",
+  "36 MEGAWATT"
+ ],
+ "benar": 0,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 40.0,
+   "satuan": "DAYA MAKSIMUM DALAM MEGAWATT",
+   "desimal": 0
+  },
+  {
+   "baris": "b4",
+   "jenis": "anggap",
+   "teks": "Durasi cadangan = *7 MENIT*"
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "40 MW x 7 menit = *Daya darurat tinggi*",
+   "hasil": "40 MW",
+   "sub": "DAPAT MENYUPLAY KOTA"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "ALASKA",
+    "nilai": 40.0,
+    "teks": "40 MW",
+    "utama": true,
+    "benda": "battery",
+    "benda_umum": "energy storage",
+    "ikon": "ikon_0.png"
+   },
+   {
+    "label": "CINA",
+    "nilai": 36.0,
+    "teks": "36 MW",
+    "benda": "battery",
+    "benda_umum": "energy storage",
+    "ikon": "ikon_1.png"
+   },
+   {
+    "label": "AUSTRALIA",
+    "nilai": 129.0,
+    "teks": "129 MW",
+    "benda": "battery",
+    "benda_umum": "energy storage",
+    "ikon": "ikon_2.png"
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b6",
+  "kata": "Jawabannya",
+  "sub": "40 megawatt daya cadangan"
+ },
+ "penutup": {
+  "baris": "b7",
+  "kata": "Tebakan",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}
