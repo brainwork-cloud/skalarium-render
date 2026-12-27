@@ -1,0 +1,70 @@
+{
+ "template": "tebak-25d",
+ "bahasa": "en",
+ "mood": "misteri",
+ "seri": "GUESS FIRST #21 · MICROWAVES",
+ "tokoh": true,
+ "latar": "panggung",
+ "hook": [
+  "WHY DO MICROWAVES",
+  "*MELT PIZZA QUICK*",
+  "SO FAST?"
+ ],
+ "opsi": [
+  "2.5 CENTIMETERS",
+  "3.2 CENTIMETERS",
+  "6.1 CENTIMETERS"
+ ],
+ "benar": 1,
+ "langkah": [
+  {
+   "baris": "b3",
+   "jenis": "hitung",
+   "nilai": 12.2,
+   "satuan": "centimeters",
+   "desimal": 1
+  },
+  {
+   "baris": "b4",
+   "jenis": "fakta",
+   "teks": "The heating is uniform only within the outer 25 to 38 millimeters of the food."
+  },
+  {
+   "baris": "b5",
+   "jenis": "rumus",
+   "teks": "(25+38)/2 = *31.5 mm*",
+   "hasil": "≈ 3.2 centimeters",
+   "sub": "AVERAGE PENETRATION"
+  }
+ ],
+ "banding": {
+  "baris": "b6",
+  "jenis": "batang",
+  "item": [
+   {
+    "label": "AVG DEPTH",
+    "nilai": 3.2,
+    "teks": "3.2 cm",
+    "utama": true,
+    "ikon": null
+   },
+   {
+    "label": "½ WAVELEN",
+    "nilai": 6.1,
+    "teks": "6.1 cm",
+    "ikon": null
+   }
+  ]
+ },
+ "jawaban": {
+  "baris": "b7",
+  "kata": "The answer",
+  "sub": "≈ 3.2 centimeters"
+ },
+ "penutup": {
+  "baris": "b8",
+  "kata": "Guess",
+  "kata_follow": "follow"
+ },
+ "subjek": "subjek.png"
+}

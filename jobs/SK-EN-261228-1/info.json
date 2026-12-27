@@ -1,0 +1,50 @@
+[
+ {
+  "key": "b1",
+  "teks": "Why do microwaves melt a frozen pizza so quickly?",
+  "dur": 3.14,
+  "sr": 48000
+ },
+ {
+  "key": "b2",
+  "teks": "Guess first! A, 2.5 centimeters. B, 3.2 centimeters. Or C, 6.1 centimeters.",
+  "dur": 8.05,
+  "sr": 48000
+ },
+ {
+  "key": "b3",
+  "teks": "Consumer microwaves run at 2.45 gigahertz, giving a wavelength of 12.2 centimeters.",
+  "dur": 6.14,
+  "sr": 48000
+ },
+ {
+  "key": "b4",
+  "teks": "The heating is uniform only within the outer 25 to 38 millimeters of the food.",
+  "dur": 4.71,
+  "sr": 48000
+ },
+ {
+  "key": "b5",
+  "teks": "Taking the average of 25 and 38 gives about 31.5 millimeters, roughly 3.2 centimeters.",
+  "dur": 6.16,
+  "sr": 48000
+ },
+ {
+  "key": "b6",
+  "teks": "That average depth is about half of the 12.2‑centimeter wavelength, which is 6.1 centimeters.",
+  "dur": 6.39,
+  "sr": 48000
+ },
+ {
+  "key": "b7",
+  "teks": "The answer is B, about 3.2 centimeters.",
+  "dur": 2.92,
+  "sr": 48000
+ },
+ {
+  "key": "b8",
+  "teks": "The next one is even crazier. Don't forget to follow Skalarium!",
+  "dur": 3.61,
+  "sr": 48000
+ }
+]
