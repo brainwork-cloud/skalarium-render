@@ -1,0 +1,18 @@
+{
+ "template": "sepele-spons",
+ "bahasa": "en",
+ "mood": "ceria",
+ "teks": {
+  "hook": "DON'T WASH<br><span class=\"m\">THAT PLATE!</span>",
+  "kunci": "sponge",
+  "bersih": "SHOULD BE<br><span class=\"k\">CLEAN?</span>",
+  "dalam": "LOOK <span class=\"m\">INSIDE</span>",
+  "miliar": "BILLION BACTERIA",
+  "manusia": "EVERY HUMAN ON EARTH",
+  "mikro": "<span class=\"m\">SMELLY ONES</span><br>TAKE OVER",
+  "ganti": "REPLACE IT<br><span class=\"k\">WEEKLY</span>",
+  "hari": "DAYS",
+  "akhir": "HOW OLD IS<br><span class=\"m\">YOUR SPONGE?</span>",
+  "sumber": "Source: Cardinale et al., Scientific Reports, 2017"
+ }
+}

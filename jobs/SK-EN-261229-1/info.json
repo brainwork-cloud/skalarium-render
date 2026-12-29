@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "Don't wash that plate yet! Look inside your sponge.",
+  "dur": 2.91,
+  "sr": 24000
+ },
+ {
+  "key": "b2",
+  "teks": "It touches soap every day, so it should be clean, right?",
+  "dur": 2.96,
+  "sr": 24000
+ },
+ {
+  "key": "b3",
+  "teks": "Let's go inside. The pores are damp, warm, and full of food scraps.",
+  "dur": 3.68,
+  "sr": 24000
+ },
+ {
+  "key": "b4",
+  "teks": "One cubic centimeter can hold up to fifty-four billion bacteria!",
+  "dur": 3.7,
+  "sr": 24000
+ },
+ {
+  "key": "b5",
+  "teks": "That's six times more than all the humans on Earth. In a piece the size of your fingertip!",
+  "dur": 4.96,
+  "sr": 24000
+ },
+ {
+  "key": "b6",
+  "teks": "Microwave it? In a German study, the bacteria behind the smell became even more dominant.",
+  "dur": 5.04,
+  "sr": 24000
+ },
+ {
+  "key": "b7",
+  "teks": "The fix is cheap: replace it every week. So, how old is your sponge?",
+  "dur": 3.72,
+  "sr": 24000
+ }
+]
