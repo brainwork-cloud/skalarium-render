@@ -1,0 +1,18 @@
+{
+ "template": "sepele-spons",
+ "bahasa": "id",
+ "mood": "ceria",
+ "teks": {
+  "hook": "JANGAN CUCI<br><span class=\"m\">PIRING DULU!</span>",
+  "kunci": "spons",
+  "bersih": "HARUSNYA<br><span class=\"k\">BERSIH?</span>",
+  "dalam": "INI <span class=\"m\">DALAMNYA</span>",
+  "miliar": "MILIAR BAKTERI",
+  "manusia": "JUMLAH MANUSIA DI BUMI",
+  "mikro": "<span class=\"m\">BAKTERI BAU</span><br>MALAH MENANG",
+  "ganti": "GANTI TIAP<br><span class=\"k\">MINGGU</span>",
+  "hari": "HARI",
+  "akhir": "UMUR SPONSMU<br><span class=\"m\">BERAPA?</span>",
+  "sumber": "Sumber: Cardinale dkk., Scientific Reports, 2017"
+ }
+}
