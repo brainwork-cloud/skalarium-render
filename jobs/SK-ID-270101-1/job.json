@@ -1,0 +1,23 @@
+{
+ "template": "sepele-uang",
+ "bahasa": "id",
+ "mood": "ceria",
+ "teks": {
+  "h1": "UANGMU LAGI<br><span class=\"m\">DIMAKAN!</span>",
+  "h2": "MASIH<br><span class=\"k\">AMAN?</span>",
+  "h3": "HARGA <span class=\"m\">NAIK</span>",
+  "n4": [
+   1000,
+   744
+  ],
+  "p4": "Rp",
+  "e4": " RB",
+  "s4": "NILAINYA 10 TAHUN LAGI",
+  "n5": "-25%",
+  "s5": "TANPA PENCURI",
+  "h6": "BUNGA KECIL?<br><span class=\"m\">TETAP TURUN</span>",
+  "h7": "BUNGA <span class=\"k\">VS</span><br>INFLASI",
+  "h8": "UANGMU NAIK<br><span class=\"m\">ATAU MENYUSUT?</span>",
+  "sumber": "Hitungan: inflasi 3% per tahun. Nov 2026: 3,01% (BPS)"
+ }
+}

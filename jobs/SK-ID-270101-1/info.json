@@ -1,0 +1,44 @@
+[
+ {
+  "key": "b1",
+  "teks": "Jangan simpan uang di bawah kasur! Tiap malam nilainya dimakan.",
+  "dur": 3.54,
+  "sr": 24000
+ },
+ {
+  "key": "b2",
+  "teks": "Satu juta ya tetap satu juta. Aman, dong?",
+  "dur": 2.28,
+  "sr": 24000
+ },
+ {
+  "key": "b3",
+  "teks": "Angkanya memang tetap. Tapi harga barang naik pelan-pelan. Namanya inflasi.",
+  "dur": 4.26,
+  "sr": 24000
+ },
+ {
+  "key": "b4",
+  "teks": "Kalau harga naik tiga persen per tahun, sepuluh tahun lagi nilainya tinggal tujuh ratus empat puluh ribuan!",
+  "dur": 5.96,
+  "sr": 24000
+ },
+ {
+  "key": "b5",
+  "teks": "Seperempat uangmu hilang, padahal nggak ada yang mencuri.",
+  "dur": 3.3,
+  "sr": 24000
+ },
+ {
+  "key": "b6",
+  "teks": "Ditabung saja? Kalau bunganya di bawah inflasi, nilainya tetap turun.",
+  "dur": 3.96,
+  "sr": 24000
+ },
+ {
+  "key": "b7",
+  "teks": "Kuncinya, bandingkan bunga dengan inflasi. Uangmu sekarang lagi naik, atau menyusut?",
+  "dur": 4.74,
+  "sr": 24000
+ }
+]
