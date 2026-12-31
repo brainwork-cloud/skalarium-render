@@ -1,0 +1,23 @@
+{
+ "template": "sepele-uang",
+ "bahasa": "en",
+ "mood": "ceria",
+ "teks": {
+  "h1": "YOUR CASH IS<br><span class=\"m\">BEING EATEN!</span>",
+  "h2": "STILL<br><span class=\"k\">SAFE?</span>",
+  "h3": "PRICES <span class=\"m\">RISE</span>",
+  "n4": [
+   1000,
+   744
+  ],
+  "p4": "$",
+  "e4": "",
+  "s4": "WHAT IT BUYS IN 10 YEARS",
+  "n5": "-25%",
+  "s5": "NO THIEF NEEDED",
+  "h6": "TINY INTEREST?<br><span class=\"m\">STILL SHRINKS</span>",
+  "h7": "INTEREST <span class=\"k\">VS</span><br>INFLATION",
+  "h8": "GROWING OR<br><span class=\"m\">SHRINKING?</span>",
+  "sumber": "Math: 3% inflation per year for 10 years"
+ }
+}
